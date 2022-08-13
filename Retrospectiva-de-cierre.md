@@ -1,0 +1,4 @@
+La comunicación entre los integrantes del equipo fue muy buena. Estuvimos en constante contacto, brindándonos ayuda y sacando dudas entre todos. Hace algunas semanas (antes del receso vacacional) tuvimos una Meet en la cual nos conocimos y coordinamos para realizar las actividades. Lo que podríamos mejorar para los próximos Sprints sería comenzar con un poco mas de tiempo de anticipación.
+La última reunión Meet fue para finalizar la actividad de Ética y Deontología Profesional y así poder finalizar la Valoración Final del Primer Cuatrimestre. 
+
+https://ideaboardz.com/for/Valoraci%C3%B3n%20Final%20Primer%20Cuatrimestre/4601077
