@@ -1,0 +1,5 @@
+1_ Consideramos que, si se ha cometido una infracción o delito, ya que se difundieron datos personales de clientes sin su previo consentimiento.
+2_ La ley aprendida en este caso es la Ley 25.326. 
+3_ Si yo fuera uno de los dueños de los animalitos fotografiados, podría hacer mi denuncia en la [Dirección Nacional de Protección de Datos Personales](https://www.argentina.gob.ar/aaip/datospersonales), porque éste es el ente que actuará frente a esta situación.
+4_ Según nuestro criterio, los responsables son: el dueño de la veterinaria, porque no ha resguardado los datos de los clientes  como debía, y el programador, por no tener presente la Ley 25.326 y por no haber revisado el material previamente, publicando datos personales en una base de datos no declarada y sin el consentimiento de los clientes. La mala comunicación entre ellos finalizó en un delito que se podría haber evitado.
+No recae ninguna culpa en los dueños de los animales, tampoco en el servidor de Internet de la Veterinaria.
